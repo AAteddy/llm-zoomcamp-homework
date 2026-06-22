@@ -9,6 +9,9 @@ wheels/
 .python-version
 pyproject.toml
 uv.lock
+llm
+
+models/
 
 # Virtual environments
 .venv
